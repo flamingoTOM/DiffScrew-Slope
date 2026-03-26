@@ -1,0 +1,10 @@
+# Large reference books (exceed GitHub 100MB limit)
+reference/
+
+# Autodesk Inventor backup/old versions
+step_model/OldVersions/
+
+# Autodesk temp files
+*.bak
+*.dwl
+*.dwl2
